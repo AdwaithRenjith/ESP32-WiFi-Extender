@@ -1,0 +1,33 @@
+# Local WiFi credentials and other secrets
+**/secrets.h
+**/secrets.local.h
+.env
+.env.*
+!.env.example
+*credentials*
+*secrets.local*
+
+# Arduino build output and compiled files
+build/
+**/build/
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.eep
+*.uf2
+*.d
+*.ino.cpp
+
+# Arduino IDE and editor state
+.arduinoIDE/
+.arduino15/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
